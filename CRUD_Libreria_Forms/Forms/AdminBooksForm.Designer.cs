@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
             GestionLabel = new Label();
             AdminLibrosGroupBox = new GroupBox();
             LibrosDataGrid = new DataGridView();
@@ -50,6 +50,7 @@
             groupBox1 = new GroupBox();
             UsersActivityChart = new System.Windows.Forms.DataVisualization.Charting.Chart();
             AdminUsersOpen = new Button();
+            label1 = new Label();
             AdminLibrosGroupBox.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)LibrosDataGrid).BeginInit();
             flowLayoutPanel1.SuspendLayout();
@@ -58,7 +59,9 @@
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)UsersActivityChart).BeginInit();
             SuspendLayout();
-
+            // 
+            // GestionLabel
+            // 
             GestionLabel.AutoSize = true;
             GestionLabel.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             GestionLabel.Location = new Point(12, 9);
@@ -66,15 +69,19 @@
             GestionLabel.Size = new Size(395, 45);
             GestionLabel.TabIndex = 0;
             GestionLabel.Text = "GESTION DE BIBLIOTECA";
-
+            // 
+            // AdminLibrosGroupBox
+            // 
             AdminLibrosGroupBox.Controls.Add(LibrosDataGrid);
-            AdminLibrosGroupBox.Location = new Point(12, 98);
+            AdminLibrosGroupBox.Location = new Point(12, 151);
             AdminLibrosGroupBox.Name = "AdminLibrosGroupBox";
             AdminLibrosGroupBox.Size = new Size(441, 196);
             AdminLibrosGroupBox.TabIndex = 1;
             AdminLibrosGroupBox.TabStop = false;
             AdminLibrosGroupBox.Text = "Administrar libros";
-
+            // 
+            // LibrosDataGrid
+            // 
             LibrosDataGrid.AllowUserToAddRows = false;
             LibrosDataGrid.AllowUserToDeleteRows = false;
             LibrosDataGrid.BorderStyle = BorderStyle.None;
@@ -88,19 +95,27 @@
             LibrosDataGrid.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             LibrosDataGrid.Size = new Size(441, 174);
             LibrosDataGrid.TabIndex = 0;
-
+            // 
+            // ID
+            // 
             ID.HeaderText = "ID";
             ID.Name = "ID";
             ID.ReadOnly = true;
-
+            // 
+            // TituloLibro
+            // 
             TituloLibro.HeaderText = "Titulo";
             TituloLibro.Name = "TituloLibro";
             TituloLibro.ReadOnly = true;
-
+            // 
+            // AutorLibro
+            // 
             AutorLibro.HeaderText = "Autor";
             AutorLibro.Name = "AutorLibro";
             AutorLibro.ReadOnly = true;
-           
+            // 
+            // AñoLibro
+            // 
             AñoLibro.HeaderText = "Año";
             AñoLibro.Name = "AñoLibro";
             AñoLibro.ReadOnly = true;
@@ -146,7 +161,7 @@
             flowLayoutPanel1.Controls.Add(AddBookButton);
             flowLayoutPanel1.Controls.Add(UpdateBookButton);
             flowLayoutPanel1.Controls.Add(DeleteBookButton);
-            flowLayoutPanel1.Location = new Point(12, 300);
+            flowLayoutPanel1.Location = new Point(12, 350);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new Size(423, 36);
             flowLayoutPanel1.TabIndex = 5;
@@ -163,16 +178,16 @@
             // 
             // BooksGivenChart
             // 
-            chartArea1.Name = "ChartArea1";
-            BooksGivenChart.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            BooksGivenChart.Legends.Add(legend1);
+            chartArea3.Name = "ChartArea1";
+            BooksGivenChart.ChartAreas.Add(chartArea3);
+            legend3.Name = "Legend1";
+            BooksGivenChart.Legends.Add(legend3);
             BooksGivenChart.Location = new Point(0, 22);
             BooksGivenChart.Name = "BooksGivenChart";
-            series1.ChartArea = "ChartArea1";
-            series1.Legend = "Legend1";
-            series1.Name = "Series1";
-            BooksGivenChart.Series.Add(series1);
+            series3.ChartArea = "ChartArea1";
+            series3.Legend = "Legend1";
+            series3.Name = "Series1";
+            BooksGivenChart.Series.Add(series3);
             BooksGivenChart.Size = new Size(398, 166);
             BooksGivenChart.TabIndex = 0;
             BooksGivenChart.Text = "chart2";
@@ -189,17 +204,17 @@
             // 
             // UsersActivityChart
             // 
-            chartArea2.Name = "ChartArea1";
-            UsersActivityChart.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            UsersActivityChart.Legends.Add(legend2);
+            chartArea4.Name = "ChartArea1";
+            UsersActivityChart.ChartAreas.Add(chartArea4);
+            legend4.Name = "Legend1";
+            UsersActivityChart.Legends.Add(legend4);
             UsersActivityChart.Location = new Point(0, 22);
             UsersActivityChart.Name = "UsersActivityChart";
             UsersActivityChart.RightToLeft = RightToLeft.No;
-            series2.ChartArea = "ChartArea1";
-            series2.Legend = "Legend1";
-            series2.Name = "Series1";
-            UsersActivityChart.Series.Add(series2);
+            series4.ChartArea = "ChartArea1";
+            series4.Legend = "Legend1";
+            series4.Name = "Series1";
+            UsersActivityChart.Series.Add(series4);
             UsersActivityChart.Size = new Size(398, 166);
             UsersActivityChart.TabIndex = 0;
             UsersActivityChart.Text = "chart1";
@@ -215,13 +230,24 @@
             AdminUsersOpen.TabIndex = 5;
             AdminUsersOpen.Text = "Administrar usuarios";
             AdminUsersOpen.UseVisualStyleBackColor = false;
-            AdminUsersOpen.Click += this.AdminUsersOpen_Click;
+            AdminUsersOpen.Click += AdminUsersOpen_Click;
+            // 
+            // label1
+            // 
+            label1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(15, 67);
+            label1.Name = "label1";
+            label1.Size = new Size(527, 45);
+            label1.TabIndex = 8;
+            label1.Text = "La Aplicación de Gestión de Biblioteca es una herramienta diseñada para facilitar la administración de libros, usuarios y préstamos dentro de una biblioteca.";
+            label1.Click += this.label1_Click;
             // 
             // AdminLibros
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(988, 563);
+            Controls.Add(label1);
             Controls.Add(groupBox1);
             Controls.Add(ChartsBookGroupBox);
             Controls.Add(flowLayoutPanel1);
@@ -259,5 +285,6 @@
         private GroupBox groupBox1;
         private System.Windows.Forms.DataVisualization.Charting.Chart UsersActivityChart;
         private Button AdminUsersOpen;
+        private Label label1;
     }
 }
