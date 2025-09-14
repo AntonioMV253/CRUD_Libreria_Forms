@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 3,
+    "UserID": 3,
+    "BookID": 4,
+    "FechaPrestamo": "2025-09-14T00:00:00-06:00"
+  },
+  {
+    "ID": 4,
+    "UserID": 3,
+    "BookID": 5,
+    "FechaPrestamo": "2025-09-14T00:00:00-06:00"
+  },
+  {
+    "ID": 5,
+    "UserID": 3,
+    "BookID": 4,
+    "FechaPrestamo": "2025-09-14T00:00:00-06:00"
+  },
+  {
+    "ID": 6,
+    "UserID": 3,
+    "BookID": 6,
+    "FechaPrestamo": "2025-09-14T00:00:00-06:00"
+  }
+]
